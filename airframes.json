@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "version": "2026.12.03-1",
+  "updatedAt": "2026-12-03T13:25:55.142Z",
+  "cards": [
+    {
+      "key": "B738@dual class",
+      "icao": "B738",
+      "variant": "Dual Class",
+      "name": "B737-800",
+      "manufacturer": "Boeing",
+      "engines": "CFM56-7B26",
+      "maxPax": 163,
+      "weights": {
+        "oewKg": 42264,
+        "mtowKg": 79333,
+        "mlwKg": 66361,
+        "mzfwKg": 62732,
+        "maxFuelKg": 20893
+      },
+      "takeoffFlaps": [
+        5
+      ],
+      "landingFlaps": [
+        30
+      ],
+      "takeoffTable": {},
+      "vref": {
+        "weightKg": 62000,
+        "vref": 144
+      },
+      "runway": {
+        "takeoffM": 3498,
+        "landingM": 1461
+      },
+      "note": "由 SimBrief 同步自動建立；襟翼與 Vref 取自 SimBrief",
+      "updatedAt": "2026-12-03T13:25:55.142Z",
+      "source": "local",
+      "auto": true
+    }
+  ]
+}
